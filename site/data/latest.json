@@ -1,19 +1,19 @@
 {
   "current": {
-    "observed_at": "2026-12-08T00:01:59+00:00",
-    "calculated_at": "2026-12-08T00:07:32.727376+00:00",
-    "utci_c": 4.8,
-    "neural_utci_c": 4.8,
+    "observed_at": "2026-12-08T11:20:58+00:00",
+    "calculated_at": "2026-12-08T11:25:38.934021+00:00",
+    "utci_c": 5.5,
+    "neural_utci_c": 5.5,
     "neural_stress_category": "Slight cold stress",
-    "polynomial_utci_c": 5.9,
+    "polynomial_utci_c": 6.6,
     "polynomial_status": "calculated_with_wind_floor",
     "polynomial_wind_speed_m_s": 0.5,
     "polynomial_stress_category": "Slight cold stress",
     "inputs": {
-      "air_temperature_c": 4.4,
-      "mean_radiant_temperature_c": 4.4,
+      "air_temperature_c": 5.0,
+      "mean_radiant_temperature_c": 5.0,
       "wind_speed_m_s": 0.0,
-      "relative_humidity_percent": 74.6
+      "relative_humidity_percent": 77.9
     },
     "shap": {
       "reference_inputs": {
@@ -25,19 +25,19 @@
       "neural": {
         "reference_utci_c": 19.62071990966797,
         "contributions_c": {
-          "air_temperature_c": -16.204645554224648,
+          "air_temperature_c": -15.59579904874166,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": 0.48531003793080646,
-          "relative_humidity_percent": 0.9084434111913046
+          "wind_speed_m_s": 0.4843207995096842,
+          "relative_humidity_percent": 1.0280627409617107
         }
       },
       "polynomial": {
         "reference_utci_c": 19.76884447123831,
         "contributions_c": {
-          "air_temperature_c": -15.549412843114343,
+          "air_temperature_c": -14.943458626470058,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": 0.9004330015490286,
-          "relative_humidity_percent": 0.7515364970259159
+          "wind_speed_m_s": 0.8868574824026272,
+          "relative_humidity_percent": 0.8923653131341771
         }
       }
     }
@@ -191,5 +191,5 @@
       "date": "2026-12-05"
     }
   ],
-  "updated_at": "2026-12-08T00:07:32.727376+00:00"
+  "updated_at": "2026-12-08T11:25:38.934021+00:00"
 }
