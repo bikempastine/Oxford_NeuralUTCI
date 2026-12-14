@@ -1,19 +1,19 @@
 {
   "current": {
-    "observed_at": "2026-12-13T16:42:02+00:00",
-    "calculated_at": "2026-12-13T16:46:46.207156+00:00",
-    "utci_c": 6.3,
-    "neural_utci_c": 6.3,
+    "observed_at": "2026-12-14T06:45:59+00:00",
+    "calculated_at": "2026-12-14T06:51:16.389032+00:00",
+    "utci_c": 8.4,
+    "neural_utci_c": 8.4,
     "neural_stress_category": "Slight cold stress",
-    "polynomial_utci_c": 7.3,
+    "polynomial_utci_c": 9.0,
     "polynomial_status": "calculated_with_wind_floor",
     "polynomial_wind_speed_m_s": 0.5,
-    "polynomial_stress_category": "Slight cold stress",
+    "polynomial_stress_category": "No thermal stress",
     "inputs": {
-      "air_temperature_c": 5.7,
-      "mean_radiant_temperature_c": 5.7,
-      "wind_speed_m_s": 0.0,
-      "relative_humidity_percent": 78.6
+      "air_temperature_c": 7.4,
+      "mean_radiant_temperature_c": 7.4,
+      "wind_speed_m_s": 0.1,
+      "relative_humidity_percent": 80.8
     },
     "shap": {
       "reference_inputs": {
@@ -23,21 +23,21 @@
         "relative_humidity_percent": 50.0
       },
       "neural": {
-        "reference_utci_c": 19.620718002319336,
+        "reference_utci_c": 19.62071990966797,
         "contributions_c": {
-          "air_temperature_c": -14.83718458811442,
+          "air_temperature_c": -12.949074904123941,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": 0.4861901601155599,
-          "relative_humidity_percent": 1.0635779698689778
+          "wind_speed_m_s": 0.5015970071156819,
+          "relative_humidity_percent": 1.1843543847401936
         }
       },
       "polynomial": {
         "reference_utci_c": 19.76884447123831,
         "contributions_c": {
-          "air_temperature_c": -14.237003705574846,
+          "air_temperature_c": -12.55651351594289,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": 0.8705995849035377,
-          "relative_humidity_percent": 0.9152061567215519
+          "wind_speed_m_s": 0.8301930823076997,
+          "relative_humidity_percent": 0.9848720887242735
         }
       }
     }
@@ -191,5 +191,5 @@
       "date": "2026-12-05"
     }
   ],
-  "updated_at": "2026-12-13T16:46:46.207156+00:00"
+  "updated_at": "2026-12-14T06:51:16.389032+00:00"
 }
