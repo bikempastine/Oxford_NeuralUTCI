@@ -1,19 +1,19 @@
 {
   "current": {
-    "observed_at": "2026-12-17T19:21:58+00:00",
-    "calculated_at": "2026-12-17T19:27:51.795478+00:00",
-    "utci_c": 7.0,
-    "neural_utci_c": 7.0,
+    "observed_at": "2026-12-17T23:08:02+00:00",
+    "calculated_at": "2026-12-17T23:14:14.685796+00:00",
+    "utci_c": 8.3,
+    "neural_utci_c": 8.3,
     "neural_stress_category": "Slight cold stress",
-    "polynomial_utci_c": 7.8,
-    "polynomial_status": "calculated",
-    "polynomial_wind_speed_m_s": 0.6,
-    "polynomial_stress_category": "Slight cold stress",
+    "polynomial_utci_c": 9.0,
+    "polynomial_status": "calculated_with_wind_floor",
+    "polynomial_wind_speed_m_s": 0.5,
+    "polynomial_stress_category": "No thermal stress",
     "inputs": {
-      "air_temperature_c": 6.3,
-      "mean_radiant_temperature_c": 6.3,
-      "wind_speed_m_s": 0.6,
-      "relative_humidity_percent": 83.3
+      "air_temperature_c": 7.4,
+      "mean_radiant_temperature_c": 7.4,
+      "wind_speed_m_s": 0.2,
+      "relative_humidity_percent": 78.5
     },
     "shap": {
       "reference_inputs": {
@@ -25,19 +25,19 @@
       "neural": {
         "reference_utci_c": 19.62071990966797,
         "contributions_c": {
-          "air_temperature_c": -14.278283596038818,
+          "air_temperature_c": -12.921869913736979,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": 0.3950247764587402,
-          "relative_humidity_percent": 1.282338619232178
+          "wind_speed_m_s": 0.502548058827718,
+          "relative_humidity_percent": 1.0960691769917805
         }
       },
       "polynomial": {
         "reference_utci_c": 19.76884447123831,
         "contributions_c": {
-          "air_temperature_c": -13.781110536147391,
+          "air_temperature_c": -12.521952966251503,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": 0.7050430595044513,
-          "relative_humidity_percent": 1.137113282890976
+          "wind_speed_m_s": 0.8300479470979234,
+          "relative_humidity_percent": 0.877950174611405
         }
       }
     }
@@ -191,5 +191,5 @@
       "date": "2026-12-05"
     }
   ],
-  "updated_at": "2026-12-17T19:27:51.795478+00:00"
+  "updated_at": "2026-12-17T23:14:14.685796+00:00"
 }
