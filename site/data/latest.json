@@ -1,19 +1,19 @@
 {
   "current": {
-    "observed_at": "2026-12-22T04:29:00+00:00",
-    "calculated_at": "2026-12-22T04:33:47.169949+00:00",
-    "utci_c": 0.9,
-    "neural_utci_c": 0.9,
+    "observed_at": "2026-12-22T12:08:57+00:00",
+    "calculated_at": "2026-12-22T12:14:35.791333+00:00",
+    "utci_c": 5.4,
+    "neural_utci_c": 5.4,
     "neural_stress_category": "Slight cold stress",
-    "polynomial_utci_c": 1.2,
-    "polynomial_status": "calculated",
-    "polynomial_wind_speed_m_s": 1.1,
+    "polynomial_utci_c": 6.2,
+    "polynomial_status": "calculated_with_wind_floor",
+    "polynomial_wind_speed_m_s": 0.5,
     "polynomial_stress_category": "Slight cold stress",
     "inputs": {
-      "air_temperature_c": 1.0,
-      "mean_radiant_temperature_c": 1.0,
-      "wind_speed_m_s": 1.1,
-      "relative_humidity_percent": 89.8
+      "air_temperature_c": 5.1,
+      "mean_radiant_temperature_c": 5.1,
+      "wind_speed_m_s": 0.0,
+      "relative_humidity_percent": 64.1
     },
     "shap": {
       "reference_inputs": {
@@ -25,19 +25,19 @@
       "neural": {
         "reference_utci_c": 19.62071990966797,
         "contributions_c": {
-          "air_temperature_c": -20.10701390107473,
+          "air_temperature_c": -15.262547810872395,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": -0.15272363026936847,
-          "relative_humidity_percent": 1.5384110609690347
+          "wind_speed_m_s": 0.4857525030771891,
+          "relative_humidity_percent": 0.5293015638987224
         }
       },
       "polynomial": {
         "reference_utci_c": 19.76884447123831,
         "contributions_c": {
-          "air_temperature_c": -19.904578322647236,
+          "air_temperature_c": -14.902081729778796,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": -0.22077864529547467,
-          "relative_humidity_percent": 1.5597774992739766
+          "wind_speed_m_s": 0.883216100714667,
+          "relative_humidity_percent": 0.4030571550333744
         }
       }
     }
@@ -189,7 +189,51 @@
         }
       },
       "date": "2026-12-05"
+    },
+    {
+      "observed_at": "2026-12-22T12:08:57+00:00",
+      "calculated_at": "2026-12-22T12:14:35.791333+00:00",
+      "utci_c": 5.4,
+      "neural_utci_c": 5.4,
+      "neural_stress_category": "Slight cold stress",
+      "polynomial_utci_c": 6.2,
+      "polynomial_status": "calculated_with_wind_floor",
+      "polynomial_wind_speed_m_s": 0.5,
+      "polynomial_stress_category": "Slight cold stress",
+      "inputs": {
+        "air_temperature_c": 5.1,
+        "mean_radiant_temperature_c": 5.1,
+        "wind_speed_m_s": 0.0,
+        "relative_humidity_percent": 64.1
+      },
+      "shap": {
+        "reference_inputs": {
+          "air_temperature_c": 20.0,
+          "mrt_minus_air_temperature_c": 0.0,
+          "wind_speed_m_s": 1.0,
+          "relative_humidity_percent": 50.0
+        },
+        "neural": {
+          "reference_utci_c": 19.62071990966797,
+          "contributions_c": {
+            "air_temperature_c": -15.262547810872395,
+            "mrt_minus_air_temperature_c": 0.0,
+            "wind_speed_m_s": 0.4857525030771891,
+            "relative_humidity_percent": 0.5293015638987224
+          }
+        },
+        "polynomial": {
+          "reference_utci_c": 19.76884447123831,
+          "contributions_c": {
+            "air_temperature_c": -14.902081729778796,
+            "mrt_minus_air_temperature_c": 0.0,
+            "wind_speed_m_s": 0.883216100714667,
+            "relative_humidity_percent": 0.4030571550333744
+          }
+        }
+      },
+      "date": "2026-12-22"
     }
   ],
-  "updated_at": "2026-12-22T04:33:47.169949+00:00"
+  "updated_at": "2026-12-22T12:14:35.791333+00:00"
 }
