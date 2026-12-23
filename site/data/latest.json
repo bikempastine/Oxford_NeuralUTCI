@@ -1,19 +1,19 @@
 {
   "current": {
-    "observed_at": "2026-12-22T19:39:01+00:00",
-    "calculated_at": "2026-12-22T19:43:47.618891+00:00",
-    "utci_c": 4.4,
-    "neural_utci_c": 4.4,
+    "observed_at": "2026-12-22T23:56:01+00:00",
+    "calculated_at": "2026-12-23T00:01:06.688341+00:00",
+    "utci_c": 4.5,
+    "neural_utci_c": 4.5,
     "neural_stress_category": "Slight cold stress",
-    "polynomial_utci_c": 5.4,
-    "polynomial_status": "calculated",
-    "polynomial_wind_speed_m_s": 0.6,
+    "polynomial_utci_c": 5.7,
+    "polynomial_status": "calculated_with_wind_floor",
+    "polynomial_wind_speed_m_s": 0.5,
     "polynomial_stress_category": "Slight cold stress",
     "inputs": {
-      "air_temperature_c": 4.1,
-      "mean_radiant_temperature_c": 4.1,
-      "wind_speed_m_s": 0.6,
-      "relative_humidity_percent": 77.2
+      "air_temperature_c": 4.0,
+      "mean_radiant_temperature_c": 4.0,
+      "wind_speed_m_s": 0.0,
+      "relative_humidity_percent": 79.4
     },
     "shap": {
       "reference_inputs": {
@@ -25,19 +25,19 @@
       "neural": {
         "reference_utci_c": 19.62071990966797,
         "contributions_c": {
-          "air_temperature_c": -16.60407336552938,
+          "air_temperature_c": -16.698018630345665,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": 0.3917166392008463,
-          "relative_humidity_percent": 0.9925872484842935
+          "wind_speed_m_s": 0.48939005533854163,
+          "relative_humidity_percent": 1.0804633299509683
         }
       },
       "polynomial": {
         "reference_utci_c": 19.76884447123831,
         "contributions_c": {
-          "air_temperature_c": -15.942595415781623,
+          "air_temperature_c": -15.981367538236448,
           "mrt_minus_air_temperature_c": 0.0,
-          "wind_speed_m_s": 0.7454179072510234,
-          "relative_humidity_percent": 0.8665336011003042
+          "wind_speed_m_s": 0.9097731854611733,
+          "relative_humidity_percent": 0.9752185920089681
         }
       }
     }
@@ -235,5 +235,5 @@
       "date": "2026-12-22"
     }
   ],
-  "updated_at": "2026-12-22T19:43:47.618891+00:00"
+  "updated_at": "2026-12-23T00:01:06.688341+00:00"
 }
